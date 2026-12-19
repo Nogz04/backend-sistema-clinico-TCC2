@@ -1,3 +1,5 @@
+> **Artigo do TCC:** o trabalho completo está no [TFG Online da UFN](https://tfgonline.lapinf.ufn.edu.br/). Para encontrá-lo, abra "Pesquise TCC (trabalhos depois 2021)", busque pelo meu nome (**Matheus Nogueira Albuquerque**) ou pelo do orientador (**Ricardo Frohlich da Silva**) e selecione o curso **Ciência da Computação**.
+
 # Instruções de instalação e execução do sistema web de apoio à decisão clínica
 
 Sistema Web de Apoio à Documentação Clínica com Transcrição de Fala e IA para Prontuários no Padrão SOAP
